@@ -1,0 +1,3 @@
+Product: hannah (pink) | Price: 87.00 | Stock: 100 | Price Category: Mid-range | Stock Status: OK
+Product: dove soap | Price: 102.00 | Stock: 49 | Price Category: Premium | Stock Status: OK
+Product: egg (medium) | Price: 20.00 | Stock: 9 | Price Category: Budget | Stock Status: Oppss.. LOW STOCK - Reorder needed
