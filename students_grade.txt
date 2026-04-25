@@ -1,0 +1,7 @@
+First Name: cheska, Last Name: pedragosa, Grade: 85, Letter: B, Status: PASSED
+First Name: yari, Last Name: pacumba, Grade: 55, Letter: F, Status: FAILED
+First Name: faye, Last Name: maningding, Grade: 99, Letter: A, Status: PASSED
+First Name: diosa, Last Name: sarte, Grade: 79, Letter: C, Status: PASSED
+First Name: princess, Last Name: turda, Grade: 71, Letter: D, Status: FAILED
+First Name: jean, Last Name: balane, Grade: 76, Letter: C, Status: PASSED
+First Name: kim seok, Last Name: jin, Grade: 98, Letter: A, Status: PASSED
